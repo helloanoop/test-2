@@ -1,0 +1,21 @@
+meta {
+  name: check
+  type: http
+  seq: 1
+}
+
+get {
+  url: www.example.com/12
+  body: none
+  auth: inherit
+}
+
+headers {
+  hello: world
+  This: application/json
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
